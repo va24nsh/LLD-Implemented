@@ -65,6 +65,12 @@ javac -d . CreationalDesignPatterns/AbstractFactoryDP/SimpleFactoryPattern/*.jav
 java java CreationalDesignPatterns.AbstractFactoryDP.SimpleFactoryPattern.Main
 ```
 
+##### Builder Pattern
+```bash
+javac -d . CreationalDesignPatterns/BuilderDP/*.java
+java java CreationalDesignPatterns.BuilderDP.Main
+```
+
 ##### Factory Pattern - Factory Method (Creates complete family)
 ```bash
 javac -d . CreationalDesignPatterns/FactoryDP/FactoryMethodPattern/*.java
