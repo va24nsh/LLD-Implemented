@@ -14,6 +14,18 @@ javac --version
 
 #### Behavioral Design Patterns
 
+##### Chain of Responsibility Pattern
+```bash
+javac -d . BehavioralDesignPatterns/ChainOfResponsibilityDP/*.java
+java BehavioralDesignPatterns.ChainOfResponsibilityDP.Main
+```
+
+##### Null Object Pattern
+```bash
+javac -d . BehavioralDesignPatterns/NullObjectDP/*.java
+java BehavioralDesignPatterns.NullObjectDP.Main
+```
+
 ##### Observer Pattern - Pull Model
 ```bash
 javac -d . BehavioralDesignPatterns/ObserverDP/PullModel/*.java
@@ -26,32 +38,25 @@ javac -d . BehavioralDesignPatterns/ObserverDP/PushModel/*.java
 java BehavioralDesignPatterns.ObserverDP.PushModel.Main
 ```
 
+##### State Pattern
+```bash
+javac -d . BehavioralDesignPatterns/StateDP/*.java
+java BehavioralDesignPatterns.StateDP.Main
+```
+
+
 ##### Strategy Pattern
 ```bash
 javac -d . BehavioralDesignPatterns/StrategyDP/*.java
 java BehavioralDesignPatterns.StrategyDP.Main
 ```
 
-#### Structural Design Patterns
-
-##### Decorator Pattern
-```bash
-javac -d . StructuralDesignPatterns/DecoratorDP/*.java
-java StructuralDesignPatterns.DecoratorDP.Main
-```
-
 #### Creational Design Patterns
 
-##### Factory Pattern - SimpleFactory Method
+##### Abstract Factory Pattern - Factory Method (Creates complete family)
 ```bash
-javac -d . CreationalDesignPatterns/FactoryDP/SimpleFactoryPattern/*.java
-java java CreationalDesignPatterns.FactoryDP.SimpleFactoryPattern.Main
-```
-
-##### Factory Pattern - Factory Method (Creates complete family)
-```bash
-javac -d . CreationalDesignPatterns/FactoryDP/FactoryMethodPattern/*.java
-java java CreationalDesignPatterns.FactoryDP.FactoryMethodPattern.Main
+javac -d . CreationalDesignPatterns/AbstractFactoryDP/FactoryMethodPattern/*.java
+java java CreationalDesignPatterns.AbstractFactoryDP.FactoryMethodPattern.Main
 ```
 
 ##### Abstract Factory Pattern - SimpleFactory Method
@@ -60,10 +65,42 @@ javac -d . CreationalDesignPatterns/AbstractFactoryDP/SimpleFactoryPattern/*.jav
 java java CreationalDesignPatterns.AbstractFactoryDP.SimpleFactoryPattern.Main
 ```
 
-##### Abstract Factory Pattern - Factory Method (Creates complete family)
+##### Factory Pattern - Factory Method (Creates complete family)
 ```bash
-javac -d . CreationalDesignPatterns/AbstractFactoryDP/FactoryMethodPattern/*.java
-java java CreationalDesignPatterns.AbstractFactoryDP.FactoryMethodPattern.Main
+javac -d . CreationalDesignPatterns/FactoryDP/FactoryMethodPattern/*.java
+java java CreationalDesignPatterns.FactoryDP.FactoryMethodPattern.Main
+```
+
+##### Factory Pattern - SimpleFactory Method
+```bash
+javac -d . CreationalDesignPatterns/FactoryDP/SimpleFactoryPattern/*.java
+java java CreationalDesignPatterns.FactoryDP.SimpleFactoryPattern.Main
+```
+
+#### Structural Design Patterns
+
+##### Adapter Pattern
+```bash
+javac -d . StructuralDesignPatterns/AdapterDP/*.java
+java StructuralDesignPatterns.AdapterDP.Main
+```
+
+##### Composite Pattern
+```bash
+javac -d . StructuralDesignPatterns/CompositeDP/*.java
+java StructuralDesignPatterns.CompositeDP.Main
+```
+
+##### Decorator Pattern
+```bash
+javac -d . StructuralDesignPatterns/DecoratorDP/*.java
+java StructuralDesignPatterns.DecoratorDP.Main
+```
+
+##### Proxy Pattern
+```bash
+javac -d . StructuralDesignPatterns/ProxyDP/*.java
+java StructuralDesignPatterns.ProxyDP.Main
 ```
 
 ### (Optional) Cleanup .class files [Ubuntu]
