@@ -1,12 +1,15 @@
 package CreationalDesignPatterns.AbstractFactoryDP.FactoryMethodPattern;
 
-public interface CarFactory {
+public abstract class CarFactory {
 
-    CarInterior createInterior();
-    CarExterior createExterior();
+    abstract CarInterior createInterior();
+    abstract CarExterior createExterior();
 
     public void produceVehicle() {
         CarInterior interior = createInterior();
         CarExterior exterior = createExterior();
+
+        interior.design();
+        exterior.decorate();
     }
 }

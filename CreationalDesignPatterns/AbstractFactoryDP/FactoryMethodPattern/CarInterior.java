@@ -1,5 +1,5 @@
 package CreationalDesignPatterns.AbstractFactoryDP.FactoryMethodPattern;
 
-public class CarInterior {
-    
+public interface CarInterior {
+    public void design();
 }

@@ -48,10 +48,22 @@ javac -d . CreationalDesignPatterns/FactoryDP/SimpleFactoryPattern/*.java
 java java CreationalDesignPatterns.FactoryDP.SimpleFactoryPattern.Main
 ```
 
-##### Factory Pattern - Factory Method
+##### Factory Pattern - Factory Method (Creates complete family)
 ```bash
 javac -d . CreationalDesignPatterns/FactoryDP/FactoryMethodPattern/*.java
 java java CreationalDesignPatterns.FactoryDP.FactoryMethodPattern.Main
+```
+
+##### Abstract Factory Pattern - SimpleFactory Method
+```bash
+javac -d . CreationalDesignPatterns/AbstractFactoryDP/SimpleFactoryPattern/*.java
+java java CreationalDesignPatterns.AbstractFactoryDP.SimpleFactoryPattern.Main
+```
+
+##### Abstract Factory Pattern - Factory Method (Creates complete family)
+```bash
+javac -d . CreationalDesignPatterns/AbstractFactoryDP/FactoryMethodPattern/*.java
+java java CreationalDesignPatterns.AbstractFactoryDP.FactoryMethodPattern.Main
 ```
 
 ### (Optional) Cleanup .class files [Ubuntu]
