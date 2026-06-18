@@ -41,4 +41,20 @@ java StructuralDesignPatterns.DecoratorDP.Main
 ```
 
 #### Creational Design Patterns
-(To be updated as patterns are implemented)
+
+##### Factory Pattern - SimpleFactory Method
+```bash
+javac -d . CreationalDesignPatterns/FactoryDP/SimpleFactoryPattern/*.java
+java java CreationalDesignPatterns.FactoryDP.SimpleFactoryPattern.Main
+```
+
+##### Factory Pattern - Factory Method
+```bash
+javac -d . CreationalDesignPatterns/FactoryDP/FactoryMethodPattern/*.java
+java java CreationalDesignPatterns.FactoryDP.FactoryMethodPattern.Main
+```
+
+### (Optional) Cleanup .class files [Ubuntu]
+```bash
+find . -name "*.class" -delete
+```
