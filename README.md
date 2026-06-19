@@ -20,6 +20,24 @@ javac -d . BehavioralDesignPatterns/ChainOfResponsibilityDP/*.java
 java BehavioralDesignPatterns.ChainOfResponsibilityDP.Main
 ```
 
+##### Command Pattern
+```bash
+javac -d . BehavioralDesignPatterns/CommandDP/*.java
+java BehavioralDesignPatterns.CommandDP.Main
+```
+
+##### Iterator Pattern
+```bash
+javac -d . BehavioralDesignPatterns/IteratorDP/*.java
+java BehavioralDesignPatterns.IteratorDP.Main
+```
+
+##### Mediator Pattern
+```bash
+javac -d . BehavioralDesignPatterns/MediatorDP/*.java
+java BehavioralDesignPatterns.MediatorDP.Main
+```
+
 ##### Null Object Pattern
 ```bash
 javac -d . BehavioralDesignPatterns/NullObjectDP/*.java
@@ -49,6 +67,12 @@ java BehavioralDesignPatterns.StateDP.Main
 ```bash
 javac -d . BehavioralDesignPatterns/StrategyDP/*.java
 java BehavioralDesignPatterns.StrategyDP.Main
+```
+
+##### Visitor Pattern
+```bash
+javac -d . BehavioralDesignPatterns/VisitorDP/*.java
+java BehavioralDesignPatterns.VisitorDP.Main
 ```
 
 #### Creational Design Patterns
@@ -91,6 +115,12 @@ javac -d . StructuralDesignPatterns/AdapterDP/*.java
 java StructuralDesignPatterns.AdapterDP.Main
 ```
 
+##### Bridge Pattern
+```bash
+javac -d . StructuralDesignPatterns/BridgeDP/*.java
+java StructuralDesignPatterns.BridgeDP.Main
+```
+
 ##### Composite Pattern
 ```bash
 javac -d . StructuralDesignPatterns/CompositeDP/*.java
@@ -101,6 +131,18 @@ java StructuralDesignPatterns.CompositeDP.Main
 ```bash
 javac -d . StructuralDesignPatterns/DecoratorDP/*.java
 java StructuralDesignPatterns.DecoratorDP.Main
+```
+
+##### Facade Pattern
+```bash
+javac -d . StructuralDesignPatterns/FacadeDP/*.java
+java StructuralDesignPatterns.FacadeDP.Main
+```
+
+##### Flyweight Pattern
+```bash
+javac -d . StructuralDesignPatterns/FlyweightDP/*.java
+java StructuralDesignPatterns.FlyweightDP.Main
 ```
 
 ##### Proxy Pattern
