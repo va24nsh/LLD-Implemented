@@ -125,6 +125,24 @@ javac -d . CreationalDesignPatterns/FactoryDP/SimpleFactoryPattern/*.java
 java java CreationalDesignPatterns.FactoryDP.SimpleFactoryPattern.Main
 ```
 
+##### Object Pool Pattern
+```bash
+javac -d . CreationalDesignPatterns/ObjectPoolDP/*.java
+java CreationalDesignPatterns.ObjectPoolDP.Main
+```
+
+##### Prototype Pattern
+```bash
+javac -d . CreationalDesignPatterns/PrototypeDP/*.java
+java CreationalDesignPatterns.PrototypeDP.Main
+```
+
+##### Singleton Pattern
+```bash
+javac -d . CreationalDesignPatterns/SingletonDP/*.java
+java CreationalDesignPatterns.SingletonDP.Main
+```
+
 #### Structural Design Patterns
 
 ##### Adapter Pattern
