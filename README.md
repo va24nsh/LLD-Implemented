@@ -26,6 +26,12 @@ javac -d . BehavioralDesignPatterns/CommandDP/*.java
 java BehavioralDesignPatterns.CommandDP.Main
 ```
 
+##### Interpretor Pattern
+```bash
+javac -d . BehavioralDesignPatterns/InterpretorDP/*.java
+java BehavioralDesignPatterns.InterpretorDP.Main
+```
+
 ##### Iterator Pattern
 ```bash
 javac -d . BehavioralDesignPatterns/IteratorDP/*.java
@@ -36,6 +42,12 @@ java BehavioralDesignPatterns.IteratorDP.Main
 ```bash
 javac -d . BehavioralDesignPatterns/MediatorDP/*.java
 java BehavioralDesignPatterns.MediatorDP.Main
+```
+
+##### Memento Pattern
+```bash
+javac -d . BehavioralDesignPatterns/MementoDP/*.java
+java BehavioralDesignPatterns.MementoDP.Main
 ```
 
 ##### Null Object Pattern
@@ -67,6 +79,12 @@ java BehavioralDesignPatterns.StateDP.Main
 ```bash
 javac -d . BehavioralDesignPatterns/StrategyDP/*.java
 java BehavioralDesignPatterns.StrategyDP.Main
+```
+
+##### Template Pattern
+```bash
+javac -d . BehavioralDesignPatterns/TemplateDP/*.java
+java BehavioralDesignPatterns.TemplateDP.Main
 ```
 
 ##### Visitor Pattern
